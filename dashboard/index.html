@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/phosphor-icons@1.4.2/src/index.min.js"></script>
+    <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ658Pj_yGpc7FisoIlJFrL2f16a7XhAdd56A&s" type="image/x-icon">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Digital College</title>
+</head>
+
+<body>
+    <!-- Container -->
+     <section class="w-full h-screen flex">
+        <aside class="w-1/6 h-full bg-white border-r border-gray-300 hidden lg:flex lg:flex-col">
+            <section class="p-6">
+                <h1 class="text-[#9333EA] font-extrabold text-xl -tracking-widest">WINDMILL</h1>
+            </section>
+            <section class="flex flex-col justify-between h-[85%]">
+                <nav class="">
+                    <!-- Lista ordenada -->
+                     <!-- <ol> -->
+
+                    <!-- Lista não ordenada -->
+                     <!-- <ul> -->
+
+                    <!-- Item da lista -->
+                     <!-- <li> -->
+
+                    <ul>
+                        <li class="">
+                            <a class="flex border-l-2 p-2 items-center gap-2 text-purple-800 bg-purple-50" href="#">
+                                <i class="ph ph-squares-four text-lg"></i>
+                                <p class="font-medium text-sm">Dashboard</p>
+                            </a>
+
+                            <a class="flex  p-2 items-center gap-2 text-gray-500" href="#">
+                                <i class="fa-regular fa-file-lines"></i>
+                                <p class="font-medium text-sm">Forms</p>
+                            </a>
+
+                            <a class="flex  p-2 items-center gap-2 text-gray-500" href="#">
+                                <i class="fa-regular fa-credit-card"></i>
+                                <p class="font-medium text-sm">Cards</p>
+                            </a>
+
+                            <a class="flex  p-2 items-center gap-2 text-gray-500" href="#">
+                                <i class="fa-solid fa-chart-simple"></i>
+                                <p class="font-medium text-sm">Charts</p>
+                            </a>
+
+                            <a class="flex  p-2 items-center gap-2 text-gray-500" href="#">
+                                <i class="ph ph-rectangle"></i>
+                                <p class="font-medium text-sm">Buttons</p>
+                            </a>
+
+                            <a class="flex  p-2 items-center gap-2 text-gray-500" href="#">
+                                <i class="ph ph-align-left-simple text-lg"></i>
+                                <p class="font-medium text-sm">Modals</p>
+                            </a>
+
+                            <a class="flex  p-2 items-center gap-2 text-gray-500" href="#">
+                                <i class="ph ph-table text-lg"></i>
+                                <p class="font-medium text-sm">Tables</p>
+                            </a>
+
+                            <a class="flex  p-2 items-center gap-2 text-gray-500" href="#">
+                                <i class="ph ph-stack-simple text-lg"></i>
+                                <p class="font-medium text-sm">Pages</p>
+                            </a>
+
+
+                        </li>
+                    </ul>
+                </nav>
+
+                <section class="p-6">
+                    <button class="bg-purple-900 text-white flex items-center gap-2 rounded-lg w-full py-2 justify-center">
+                        Create account
+                        <i class="ph ph-user-plus"></i>
+                    </button>
+                </section>
+            </section>
+        </aside>
+        
+        <section class="w-full">
+            <header class="h-fit bg-white flex justify-between border-b border-gray-300">
+                <section class="px-8 py-3.5 flex items-center gap-2">
+                    <i class="ph-bold ph-list lg:!hidden"></i>
+                    <span class="bg-slate-100 w-[576px] py-2.5 px-3 items-center md:flex gap-2.5 rounded-xl hidden">
+                        <i class="ph-bold ph-magnifying-glass"></i>
+                        <input type="text" class="w-full outline-0" placeholder="Search for projects">
+                    </span>
+                </section>
+                <section class="flex items-center text-sm text-slate-600 gap-6 px-8">
+                    <i class="ph-bold ph-moon text-xl !hidden lg:!flex"></i>
+                    <i class="ph-bold ph-bell text-xl !hidden lg:!flex"></i>
+
+                    <i class="ph-bold ph-magnifying-glass lg:!hidden !flex"></i>
+                    
+                    <div class="flex gap-1">
+                        <i class="ph-bold ph-user-circle text-xl"></i>
+                        <p class="text-slate-800 hidden lg:flex">Profile</p>
+                    </div>
+                </section>
+            </header>
+
+            <main class="p-8 space-y-8 bg-[#F8F9FA]">
+                <!-- Card Github -->
+                 <section class="bg-linear-to-r from-[#650CD9] to-[#7E3AF2] flex justify-between items-center p-6 rounded-xl">
+                    <!-- Esquerda -->
+                     <div class="text-white">
+                        <h1 class="text-xl font-bold">Star this project on GitHub</h1>
+                        <p class="text-sm">Give us a star if you like our dashboard and want to support our work.</p>
+                     </div>
+
+                     <!-- Direita -->
+                      <div class="bg-white h-fit  rounded-lg cursor-pointer">
+                        <a class="w-full h-full" href="http://www.github.com" target="_blank" rel="noopener noreferrer">
+                            <button class="cursor-pointer px-5 py-2.5 flex items-center text-[#650CD9] gap-2 w-full h-full">
+                                <p class="text-sm font-bold">View on GitHub</p>
+                                <i class="ph ph-arrow-square-up-right"></i>
+                            </button>
+                        </a>
+                      </div>
+                 </section>
+
+                 <h1 class="text-3xl font-extrabold">Dashboard</h1>
+
+                 <!-- Container dos Cards -->
+                 <section class="flex gap-6 flex-wrap">
+                    <!-- Card -->
+                    <div class="bg-white px-6 py-12 rounded-xl border border-gray-200 flex items-center gap-4 flex-1">
+                        <!-- Ícone -->
+                         <div class="bg-orange-100 size-10 flex items-center justify-center rounded-full">
+                            <i class="ph-bold ph-users text-orange-600 text-xl"></i>
+                         </div>
+                         <!-- Titulo e dados -->
+                        <div class="">
+                            <p class="text-xs">TOTAL CLIENTS</p>
+                            <b class="text-xl">6389</b>
+                        </div>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="bg-white px-6 py-12 rounded-xl border border-gray-200 flex items-center gap-4 flex-1">
+                        <!-- Ícone -->
+                         <div class="bg-orange-100 size-10 flex items-center justify-center rounded-full">
+                            <i class="ph-bold ph-users text-orange-600 text-xl"></i>
+                         </div>
+                         <!-- Titulo e dados -->
+                        <div class="">
+                            <p class="text-xs">ACCOUNT BALANCE</p>
+                            <b class="text-xl">$
+46,760.89</b>
+                        </div>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="bg-white px-6 py-12 rounded-xl border border-gray-200 flex items-center gap-4 flex-1">
+                        <!-- Ícone -->
+                         <div class="bg-orange-100 size-10 flex items-center justify-center rounded-full">
+                            <i class="ph-bold ph-users text-orange-600 text-xl"></i>
+                         </div>
+                         <!-- Titulo e dados -->
+                        <div class="">
+                            <p class="text-xs">NEW SALES</p>
+                            <b class="text-xl">376</b>
+                        </div>
+                    </div>
+
+                    <!-- Card -->
+                    <div class="bg-white px-6 py-12 rounded-xl border border-gray-200 flex items-center gap-4 flex-1">
+                        <!-- Ícone -->
+                         <div class="bg-orange-100 size-10 flex items-center justify-center rounded-full">
+                            <i class="ph-bold ph-users text-orange-600 text-xl"></i>
+                         </div>
+                         <!-- Titulo e dados -->
+                        <div class="">
+                            <p class="text-xs">PENDING CONTACTS</p>
+                            <b class="text-xl">35</b>
+                        </div>
+                    </div>
+
+                    
+                    
+                 </section>
+
+                 <!-- Container da tabela -->
+                  <section class="">
+                    <table class="w-full">
+                        <!-- Cabeçalho da tabela -->
+                        <thead class="">
+                            <tr class="uppercase">
+                                <th class="text-left py-6">Client</th>
+                                <th class="text-left py-6">Amount</th>
+                                <th class="text-left py-6">Status</th>
+                                <th class="text-left py-6">Date</th>
+                                <th class="text-right py-6">Actions</th>
+                            </tr>
+                        </thead>
+
+                        <!-- Corpo da tabela -->
+                         <tbody class="">
+                            <tr class="bg-white">
+                                <td class="py-6">
+                                    <div class="flex items-center gap-2">
+                                        <span class="size-8 bg-purple-600 flex rounded-full"></span>
+
+                                        <div class="">
+                                            <b class="">Hans Burger</b>
+                                            <p class="text-gray-500">10x Developer</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-6">$ 863.45</td>
+                                <td class="py-6">
+                                    <div class="bg-green-200 text-green-800 rounded-full w-fit px-3">
+                                        APPROVED
+                                    </div>
+                                </td>
+                                <td class="py-6">16/04/2026</td>
+                                <td class="text-right py-6"><i class="ph ph-dots-three-vertical text-2xl text-gray-500"></i></td>
+                            </tr>
+
+                            <tr class="bg-white">
+                                <td class="py-6">
+                                    <div class="flex items-center gap-2">
+                                        <span class="size-8 bg-purple-600 flex rounded-full"></span>
+
+                                        <div class="">
+                                            <b class="">Hans Burger</b>
+                                            <p class="text-gray-500">10x Developer</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-6">$ 863.45</td>
+                                <td class="py-6">
+                                    <div class="bg-green-200 text-green-800 rounded-full w-fit px-3">
+                                        APPROVED
+                                    </div>
+                                </td>
+                                <td class="py-6">16/04/2026</td>
+                                <td class="text-right py-6"><i class="ph ph-dots-three-vertical text-2xl text-gray-500"></i></td>
+                            </tr>
+
+                            <tr class="bg-white">
+                                <td class="py-6">
+                                    <div class="flex items-center gap-2">
+                                        <span class="size-8 bg-purple-600 flex rounded-full"></span>
+
+                                        <div class="">
+                                            <b class="">Hans Burger</b>
+                                            <p class="text-gray-500">10x Developer</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-6">$ 863.45</td>
+                                <td class="py-6">
+                                    <div class="bg-green-200 text-green-800 rounded-full w-fit px-3">
+                                        APPROVED
+                                    </div>
+                                </td>
+                                <td class="py-6">16/04/2026</td>
+                                <td class="text-right py-6"><i class="ph ph-dots-three-vertical text-2xl text-gray-500"></i></td>
+                            </tr>
+
+                            <tr class="bg-white">
+                                <td class="py-6">
+                                    <div class="flex items-center gap-2">
+                                        <span class="size-8 bg-purple-600 flex rounded-full"></span>
+
+                                        <div class="">
+                                            <b class="">Hans Burger</b>
+                                            <p class="text-gray-500">10x Developer</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-6">$ 863.45</td>
+                                <td class="py-6">
+                                    <div class="bg-green-200 text-green-800 rounded-full w-fit px-3">
+                                        APPROVED
+                                    </div>
+                                </td>
+                                <td class="py-6">16/04/2026</td>
+                                <td class="text-right py-6"><i class="ph ph-dots-three-vertical text-2xl text-gray-500"></i></td>
+                            </tr>
+
+                            <tr class="bg-white">
+                                <td class="py-6">
+                                    <div class="flex items-center gap-2">
+                                        <span class="size-8 bg-purple-600 flex rounded-full"></span>
+
+                                        <div class="">
+                                            <b class="">Hans Burger</b>
+                                            <p class="text-gray-500">10x Developer</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="py-6">$ 863.45</td>
+                                <td class="py-6">
+                                    <div class="bg-green-200 text-green-800 rounded-full w-fit px-3">
+                                        APPROVED
+                                    </div>
+                                </td>
+                                <td class="py-6">16/04/2026</td>
+                                <td class="text-right py-6"><i class="ph ph-dots-three-vertical text-2xl text-gray-500"></i></td>
+                            </tr>
+                         </tbody>
+                    </table>
+                  </section>
+            </main>
+        </section>
+
+     </section>
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    position: relative;
+    height: 100vh;
+    background-image: url('https://img.freepik.com/vetores-gratis/padrao-de-linha-de-grade-de-perspectiva-abstrata-em-fundo-branco_1017-56022.jpg?semt=ais_hybrid&w=740&q=80');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.container main .topo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.fa-key {
+    font-size: 28px;
+    border: 1px solid var(--Colors-Border-border-primary, rgba(213, 215, 218, 1));
+    padding: 14px;
+    border-radius: 12px;
+}
+
+.container main .topo h1 {
+    font-size: 30px;
+}
+
+.container main .topo p {
+    color: #535862;
+}
+
+.container main form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.container main form input {
+    padding: 10px 14px;
+    border-radius: 8px;
+    border-color: #D5D7DA;
+    border-style: solid;
+}
+
+.container main form button {
+    background-color: #7F56D9;
+    border: 0;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.container main form .caixa {
+    flex-direction: column;
+    display: flex;
+    gap: 6px;
+}
+
+.container main footer a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    gap: 4px;
+    color: #535862;
+}
+
+.container main footer a i {
+    color: #A4A7AE;
+}
+
+/* Media query */
+
+@media(max-width: 252px) {
+    .container main {
+        padding: 8px;
+    }
+}
